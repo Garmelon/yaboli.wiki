@@ -1,6 +1,6 @@
 # Welcome to the yaboli wiki!
 
-`register_command(command_name, command_function, specific=False`
+`register_command(command_name, command_function, specific=False)`
 * `command_name`: The name of the command. If this is `"cheese"`, for example, then the bot responds to the command `!cheese`.
 * `command_function`: The (async) function to be called when someone uses the command. Further detail below.
 * `specific`: Whether the @botname must follow the command in order for the bot to activate. Example for a specific command: `!cheese @CheeseBot Leerdammer`
