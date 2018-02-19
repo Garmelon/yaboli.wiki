@@ -10,3 +10,5 @@ It is passed two parameters:
 `async def some_command(message, argstr)`
 * `message`: The Message object representing the message which contains the command.
 * `argstr`: The part of the message which is the argument to the command. This is basically the message without the `!cheese` part, and, if this is a specific command, without the `@botname` part too.
+
+Here's some other [info on `__init__`](__init__)
